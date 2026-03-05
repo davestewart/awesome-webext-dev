@@ -25,6 +25,7 @@ Code Samples
 Open Source Extensions
 
 - [automa](https://github.com/AutomaApp/automa) - A browser extension for automating your browser by connecting blocks
+- [citeme](https://github.com/danielnichiata96/citeme) - Search 11+ academic databases and get formatted citations in 40+ styles (WXT, Manifest V3)
 - [workflowy-multiflow](https://github.com/davestewart/workflowy-multiflow) - A column view for Workflowy
 - [awesome-browser-extensions-for-github](https://github.com/stefanbuck/awesome-browser-extensions-for-github) - 60+ GitHub extensions with links to source code
 
