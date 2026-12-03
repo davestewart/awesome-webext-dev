@@ -35,6 +35,7 @@ Frameworks
 - [wxt](https://github.com/wxt-dev/wxt) - Next-gen framework for developing web extensions
 - [plasmo](https://github.com/PlasmoHQ/plasmo) - helps you build, test, and deploy browser extensions
 - [webextension-toolbox](https://github.com/webextension-toolbox/webextension-toolbox) - Small CLI toolbox for cross-browser WebExtension development
+- [vite-mv3-sw-compile-persist](https://github.com/GameGC/vite-mv3-sw-compile-persist) - Vite plugin that keeps MV3 background worker state and timers across restarts
 
 Boilerplates
 
